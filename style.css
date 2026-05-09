@@ -609,7 +609,9 @@ footer strong{color:var(--text);}
     background:var(--bg-alt);
     border-bottom:1px solid var(--border);
     padding:1rem 0;
-    z-index:999;
+    z-index:998;
+    max-height:calc(100vh - 200px);
+    overflow-y:auto;
   }
   .nav-links.active .nav-link{
     display:block;
@@ -617,13 +619,14 @@ footer strong{color:var(--text);}
     border-bottom:1px solid rgba(255,255,255,0.05);
   }
   .btn-hire.active{
-    position:absolute;
-    top:auto;
-    bottom:1rem;
-    left:1.5rem;
-    right:1.5rem;
+    display:flex !important;
+    margin-top:0.5rem;
+    margin-left:1.5rem;
+    margin-right:1.5rem;
     width:calc(100% - 3rem);
     justify-content:center;
+    position:relative;
+    z-index:999;
   }
   .menu-toggle{
     display:flex;
