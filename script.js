@@ -140,3 +140,24 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     }
   });
 });
+
+/* ── MENU TOGGLE ── */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinksContainer = document.querySelector(".nav-links");
+const btnHire = document.querySelector(".btn-hire");
+
+menuToggle.addEventListener("click", () => {
+  navLinksContainer.classList.toggle("active");
+  btnHire.classList.toggle("active");
+  menuToggle.classList.toggle("active");
+});
+
+// Close menu when a nav link is clicked
+document.querySelectorAll(".nav-link").forEach((link) => {
+  link.addEventListener("click", () => {
+    navLinksContainer.classList.remove("active");
+    btnHire.classList.remove("active");
+    menuToggle.classList.remove("active");
+  });
+});
